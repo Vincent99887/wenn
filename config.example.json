@@ -1,0 +1,14 @@
+{
+  "_说明1": "把本文件复制成 config.json 并填入凭据，模型即自动启用；不配置则仍可运行（纯规则模式）。",
+  "_说明2": "星火有两套凭据，控制台给你哪种就用哪种：三件套 -> app_id/api_key/api_secret；APIPassword -> api_password。",
+  "_说明3": "本地模型（Ollama）不需要 key：base_url 填 http://127.0.0.1:11434/v1 即可。",
+  "_说明4": "同时填了三件套和 api_password 时，优先使用 WebSocket 三件套。",
+
+  "app_id": "",
+  "api_key": "",
+  "api_secret": "",
+
+  "base_url": "https://spark-api-open.xf-yun.com/v1",
+  "model": "generalv3.5",
+  "api_password": ""
+}

@@ -1,0 +1,5 @@
+{
+  "base_url": "https://maas-api.cn-huabei-1.xf-yun.com/v2",
+  "api_password": "ak-e04f9a247d5a3b13123cae251405e9f6",
+  "model": "spark-x2.5-1.7b"
+}
