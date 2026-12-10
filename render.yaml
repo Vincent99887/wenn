@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: wenn-health
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      # Do NOT set PORT here: Render injects PORT and routes to it.
+      # Hardcoding a port causes 502.
+      - key: HOST
+        value: 0.0.0.0
+      - key: LLM_BASE_URL
+        value: https://maas-api.cn-huabei-1.xf-yun.com/v2
+      - key: LLM_MODEL
+        value: spark-x2.5-1.7b
+      - key: LLM_API_KEY
+        sync: false
